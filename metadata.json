@@ -1,0 +1,6 @@
+{
+  "name": "Chat Box",
+  "description": "Your everyday AI assistant. Fast, friendly multimodal conversational assistant with history, markdown, voice, and streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
