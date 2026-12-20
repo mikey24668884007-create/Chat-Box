@@ -410,8 +410,18 @@ export default function App() {
   };
 
   return (
-    <div className="flex h-screen w-screen overflow-hidden bg-gradient-to-br from-[#87CEEB] to-[#5fb6dc] dark:from-[#0b1e2d] dark:to-[#06131c]">
-      
+    <div className="flex h-screen w-screen overflow-hidden bg-[#1e90ff] dark:bg-[#0a192f] relative">
+      {/* Palm tree background illustration in the middle */}
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-20 dark:opacity-12 z-0">
+        <svg className="w-[500px] h-[500px] text-white" viewBox="0 0 512 512" fill="currentColor">
+          <path d="M256 60 C256 140 256 220 256 320 Q245 400 210 480 Q255 460 272 400 Q260 360 256 320 C300 240 400 210 470 230 C380 260 300 280 256 320 C230 250 150 200 60 220 C140 250 210 280 256 320 Z" />
+          <path d="M256 320 C240 240 200 150 110 100 C170 170 220 250 256 320 Z" />
+          <path d="M256 320 C270 230 330 150 420 120 C340 180 280 260 256 320 Z" />
+          <path d="M256 320 C320 250 400 240 470 230 C380 260 300 280 256 320 Z" />
+          <path d="M256 320 C200 250 120 240 60 220 C140 250 210 280 256 320 Z" />
+        </svg>
+      </div>
+
       {/* Sidebar */}
       <Sidebar
         conversations={conversations}

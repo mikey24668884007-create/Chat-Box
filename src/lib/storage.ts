@@ -32,7 +32,24 @@ export function saveConversations(conversations: Conversation[]): void {
   try {
     localStorage.setItem(CONVERSATIONS_KEY, JSON.stringify(conversations));
   } catch (e) {
-    console.error('Failed to save conversations to localStorage', e);
+    console.warn('localStorage quota exceeded, attempting to prune attachments...', e);
+    try {
+      const pruned = conversations.map((c, idx) => {
+        if (idx > 1) {
+          return {
+            ...c,
+            messages: c.messages.map(m => ({
+              ...m,
+              attachments: undefined
+            }))
+          };
+        }
+        return c;
+      });
+      localStorage.setItem(CONVERSATIONS_KEY, JSON.stringify(pruned));
+    } catch (err) {
+      console.error('Failed to save conversations even after pruning', err);
+    }
   }
 }
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Menu, Settings, Plus, Sun, Moon, Sparkles } from 'lucide-react';
+import { Menu, Settings, Plus, Sun, Moon, Sparkles, Share2 } from 'lucide-react';
 
 interface HeaderProps {
   onToggleSidebar: () => void;
@@ -52,6 +52,19 @@ export const Header: React.FC<HeaderProps> = ({
         >
           <Plus className="w-4 h-4" />
           <span className="hidden sm:inline">New Chat</span>
+        </button>
+
+        <button
+          onClick={() => {
+            const shareUrl = "https://ais-pre-z4s4ue4exkevlvfjv5ltbv-612361828981.europe-west3.run.app";
+            navigator.clipboard.writeText(shareUrl);
+            alert("Share link copied to clipboard! Anyone with this link can use Chat Box.");
+          }}
+          className="p-2.5 rounded-xl hover:bg-black/5 dark:hover:bg-white/5 text-slate-700 dark:text-slate-300 transition-colors flex items-center gap-1.5"
+          title="Share app link with others"
+        >
+          <Share2 className="w-4 h-4 text-[#25D366]" />
+          <span className="hidden lg:inline text-xs font-medium">Share</span>
         </button>
 
         <button

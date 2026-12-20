@@ -39,7 +39,7 @@ export const Markdown: React.FC<MarkdownProps> = ({ content }) => {
             );
           },
           p({ children }) {
-            return <p className="mb-3 last:mb-0">{children}</p>;
+            return <div className="mb-3 last:mb-0">{children}</div>;
           },
           ul({ children }) {
             return <ul className="list-disc pl-5 mb-3 space-y-1">{children}</ul>;

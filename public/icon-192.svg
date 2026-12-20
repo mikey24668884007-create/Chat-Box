@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#1a1a1a"/>
+  <path d="M48 52 C48 38.745 58.745 28 72 28 H120 C133.255 28 144 38.745 144 52 V108 C144 121.255 133.255 132 120 132 H96 L68 152 V132 H72 C58.745 132 48 121.255 48 108 Z" fill="#25D366" />
+  <text x="96" y="90" font-family="system-ui, -apple-system, sans-serif" font-weight="bold" font-size="46" fill="#ffffff" text-anchor="middle">CB</text>
+</svg>
